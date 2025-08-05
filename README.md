@@ -66,9 +66,8 @@
 
 ### 📫 Let's Connect!
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/khushi-mann/)
-- 🧑‍💻 [Portfolio](#) *(Add your portfolio link if available)*
-- 📧 Email: *your-email@example.com*
+- 💼 [LinkedIn](https://www.linkedin.com/in/khushi-mann-2ba95a363)
+- 📧 Email: Khushimann2702@gmail.com
 
 ---
 
